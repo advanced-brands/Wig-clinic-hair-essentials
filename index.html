@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wig clinic & hair essentials
+</title>
+<link rel="icon" type="image/png" href="images/logo.jpeg">
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Wig clinic & hair essentials</h1>
+        <p>Human and synthetic wigs at affordable price</p>
+        
+        <p>📍 Galiraya L3 381</p>
+        <p>+256.784.271.673</p>
+        <button onclick="scrollToProducts()">Shop PRODUCTS</button>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+    <h2>PRODUCTS</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="images/CLOSURES.PNG">
+            <h3>CLOSURES</h3>
+            <p>High-quality closures for wigs</p>
+            <span>195,000/=UGX</span>
+            <button onclick="addToCart('CLOSURES',195000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/electric hair brush.webp">
+            <h3>ELECTRIC HAIR BRUSH</h3>
+            <p>Styling and straightening tool</p>
+            <span>40,000/=UGX</span>
+            <button onclick="addToCart('ELECTRIC HAIR BRUSH',40000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/HAIR CURLER.jfif">
+            <h3>HAIR CURLER</h3>
+            <p>Styling tool for creating curls</p>
+            <span>80,000/=UGX</span>
+            <button onclick="addToCart('HAIR CURLER',80000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/PORTABLE HAIR DRYER.jfif">
+            <h3>PORTABLE HAIR DRYER</h3>
+            <p>Convenient and powerful hair drying solution</p>
+            <span>40,000/=UGX</span>
+            <button onclick="addToCart('PORTABLE HAIR DRYER',40000)">Add</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CART BAR -->
+<div class="cart-bar">
+    <div>
+        🛒 <span id="count">0</span> items
+    </div>
+    <div>
+        Total: UGX <span id="total">0</span>
+    </div>
+    <button onclick="checkout()">Order Now</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Wig clinic & hair essentials</h3>
+    
+    <p>📞 +256.784.271.673</p>
+    <p>© 2026 Wig clinic & hair essentials 🛍️. All rights reserved.</p>
+    <a href="https://advanced-brands.github.io/Portfolio/" class="footer-brand-logo" target="_blank"><img src="images/AB logo.png" alt="Advanced Brands"></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
